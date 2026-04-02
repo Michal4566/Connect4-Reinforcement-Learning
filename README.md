@@ -79,7 +79,6 @@ Uwagi do interpretacji:
 - `Connect4_MCTS_Classic.ipynb` - klasyczne MCTS (UCB + rollout)
 - `env/Connect4MDP.py` - srodowisko gry (stany, akcje, nagrody, terminalnosc)
 - `linear_q_weights.npy` - zapisane wagi modelu liniowego
-- `connect4_policy.pkl` - zapisana polityka i wartosci stanow
 - `connect4_approx_demo.gif`, `connect4_mcts_vs_pi.gif` - animacje demonstracyjne
 
 ## Srodowisko i zaleznosci
@@ -102,5 +101,4 @@ pip install numpy matplotlib imageio ipython
 2. Uruchom wybrany notebook (`Connect4_*.ipynb`) od pierwszej komorki.
 3. Dla szybkiego odtworzenia wynikow:
    - `Connect4_LinearApprox_New.ipynb` moze wczytac `linear_q_weights.npy`
-   - `Connect4_PolicyImp.ipynb` moze wczytac `connect4_policy.pkl`
 4. Dla pelnego treningu od zera uruchom komorki treningowe i ewaluacyjne.
